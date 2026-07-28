@@ -1,0 +1,122 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    padding:30px;
+}
+
+/* Heading */
+h3{
+    text-align:center;
+    color:white;
+    font-size:35px;
+    margin-bottom:25px;
+}
+
+/* Inputs */
+input{
+    width:350px;
+    display:block;
+    margin:12px auto;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+/* Add Button */
+.addBtn{
+    display:block;
+    margin:20px auto;
+    padding:12px 30px;
+    background:#22c55e;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.addBtn:hover{
+    background:#16a34a;
+}
+
+/* Students Container */
+#div{
+    width:100%;
+    margin-top:30px;
+}
+
+/* Student Card */
+.card{
+    width: 430px;
+    margin: 25px auto;
+    background: #fff;
+    border: 3px solid #2563eb;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Student Name */
+.card h2{
+    margin: 0;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    border-bottom: 2px solid #000;
+}
+
+/* Student Info */
+.card p{
+    margin: 0;
+    padding: 15px;
+    border-bottom: 2px solid #d1d5db;
+    font-size: 17px;
+    background: #f8fafc;
+}
+
+/* Buttons Box */
+.btns{
+    display: flex;
+    border-top: 2px solid #000;
+}
+
+/* Delete Button */
+.deleteBtn{
+    flex: 1;
+    background: #ef4444;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-right: 2px solid white;
+    cursor: pointer;
+}
+
+/* Edit Button */
+.editBtn{
+    flex: 1;
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.deleteBtn:hover{
+    background: #dc2626;
+}
+
+.editBtn:hover{
+    background: #1d4ed8;
+}
